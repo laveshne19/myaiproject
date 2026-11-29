@@ -42,6 +42,19 @@ export function Hero() {
             </p>
           </Reveal>
 
+          <Reveal variants={fadeUp} delay={0.13}>
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="rounded-full bg-signal px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-signal-ink">
+                {site.price.discountPercent}% off launch offer
+              </span>
+              <span className="text-sm text-ink-muted">
+                ₹{site.price.display}{" "}
+                <span className="text-ink-faint line-through">MRP ₹{site.price.mrp}</span>{" "}
+                · save ₹{site.price.savings}
+              </span>
+            </div>
+          </Reveal>
+
           <Reveal variants={fadeUp} delay={0.15}>
             <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
               <Button href={site.amazonUrl} variant="primary" className="h-14 px-8 text-base">
@@ -56,8 +69,7 @@ export function Hero() {
 
           <Reveal variants={fadeUp} delay={0.2}>
             <div className="flex items-center gap-3 pt-2 text-sm text-ink-faint">
-              <span className="flex items-center gap-1 text-signal">★★★★</span>
-              <p>3.8 rated · 160+ reviews on Amazon.in</p>
+              <p>Sold on Amazon.in · No-cost EMI · GST invoice · Easy returns</p>
             </div>
           </Reveal>
         </div>

@@ -9,7 +9,7 @@ const reasons = [
   {
     title: "One price, not a subscription",
     detail:
-      "GPT-5.2 transcription, summaries, and Ask Recolx AI are included free with the ₹12,999 device — upgrade to Pro or Unlimited only if you need more.",
+      "GPT-5.2 transcription, summaries, and Ask Recolx AI are included free with the ₹8,999 device — upgrade to Pro or Unlimited only if you need more.",
   },
   {
     title: "Structured summaries, not a wall of text",
@@ -33,7 +33,7 @@ const reasons = [
   {
     title: "Easy on the wallet",
     detail:
-      "No-cost EMI available from ₹352/month, secure checkout, and a GST invoice for business purchases.",
+      "No-cost EMI available on Amazon checkout, secure payment, and a GST invoice for business purchases.",
   },
 ];
 

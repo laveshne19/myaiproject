@@ -15,7 +15,7 @@ const markRows: { feature: string; recolx: Cell; plaud: Cell; phone: Cell }[] = 
 ];
 
 const textRows: { feature: string; recolx: string; plaud: string }[] = [
-  { feature: "Device price", recolx: "₹12,999 one-time (incl. GST)", plaud: "—" },
+  { feature: "Device price", recolx: "₹8,999 launch offer (incl. GST, MRP ₹29,990)", plaud: "—" },
   { feature: "Pro plan", recolx: "₹1,399/mo (₹6,899/yr billed annually)", plaud: "₹1,999/mo (₹9,900/yr billed annually)" },
   { feature: "Unlimited plan", recolx: "₹2,099/mo (₹17,399/yr billed annually)", plaud: "₹2,999/mo (₹24,900/yr billed annually)" },
   { feature: "Built-in summary templates", recolx: "71", plaud: "10,000+" },

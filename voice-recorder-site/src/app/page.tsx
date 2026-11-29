@@ -10,6 +10,7 @@ import { Comparison } from "@/components/sections/Comparison";
 import { TechDiagram } from "@/components/sections/TechDiagram";
 import { Pricing } from "@/components/sections/Pricing";
 import { OrderInquiry } from "@/components/sections/OrderInquiry";
+import { BlogTeaser } from "@/components/sections/BlogTeaser";
 import { FAQ } from "@/components/sections/FAQ";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 
@@ -33,6 +34,7 @@ export default function Home() {
         <Comparison />
         <Pricing />
         <OrderInquiry />
+        <BlogTeaser />
         <FAQ />
         <FinalCTA />
       </main>

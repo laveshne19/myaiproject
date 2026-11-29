@@ -73,8 +73,14 @@ export function Pricing() {
         <Reveal variants={fadeUp}>
           <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 rounded-3xl border border-border bg-white/[0.03] p-8 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-col gap-1">
-              <h3 className="text-lg font-semibold text-ink">Recolx Tap device</h3>
+              <div className="flex items-center gap-2">
+                <h3 className="text-lg font-semibold text-ink">Recolx Tap device</h3>
+                <span className="rounded-full bg-signal px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase tracking-[0.12em] text-signal-ink">
+                  {site.price.discountPercent}% off
+                </span>
+              </div>
               <p className="text-sm text-ink-muted">The recorder itself — required once, works with every plan below.</p>
+              <p className="text-xs text-signal">Launch offer: save ₹{site.price.savings} vs MRP</p>
             </div>
             <div className="flex items-center gap-3">
               <span className="text-3xl font-semibold tracking-tight text-ink">₹{site.price.display}</span>

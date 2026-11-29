@@ -57,7 +57,7 @@ const product = {
       "@type": "Offer",
       name: "Amazon.in",
       priceCurrency: "INR",
-      price: "9999",
+      price: site.price.amount,
       itemCondition: "https://schema.org/NewCondition",
       availability: "https://schema.org/InStock",
       url: site.amazonUrl,

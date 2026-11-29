@@ -49,7 +49,7 @@ export default async function Image() {
             {site.tagline}
           </div>
           <div style={{ display: "flex", fontSize: 22, color: "#e8a655", marginTop: 24, fontWeight: 600 }}>
-            ₹{site.price.display} · GPT-5.2 powered
+            ₹{site.price.display} · {site.price.discountPercent}% off MRP · GPT-5.2 powered
           </div>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
