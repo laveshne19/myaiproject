@@ -134,7 +134,7 @@ export function Pricing() {
                 </ul>
 
                 <Button
-                  href="#"
+                  href={plan.name === "Starter" ? site.amazonUrl : "/#order"}
                   variant={plan.highlight ? "primary" : "secondary"}
                   className="w-full"
                 >

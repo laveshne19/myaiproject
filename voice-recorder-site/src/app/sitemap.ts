@@ -17,6 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "daily",
       priority: 0.9,
     },
+    { url: `${base}/privacy/`, changeFrequency: "yearly", priority: 0.2 },
+    { url: `${base}/terms/`, changeFrequency: "yearly", priority: 0.2 },
     ...posts.map((p) => ({
       url: `${base}/blog/${p.slug}/`,
       lastModified: p.date,

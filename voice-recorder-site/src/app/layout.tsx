@@ -82,6 +82,12 @@ export default function RootLayout({
       className={`${inter.variable} ${spaceMono.variable} h-full dark`}
     >
       <body className="min-h-full flex flex-col bg-bg text-ink antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-signal focus:px-5 focus:py-3 focus:text-sm focus:font-medium focus:text-signal-ink"
+        >
+          Skip to content
+        </a>
         <StructuredData />
         {children}
       </body>

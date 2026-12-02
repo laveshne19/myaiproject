@@ -112,7 +112,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Nav />
-      <main className="flex-1 pt-36 pb-24">
+      <main id="main" className="flex-1 pt-36 pb-24">
         <Container className="mx-auto flex max-w-3xl flex-col gap-10">
           <nav aria-label="Breadcrumb" className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-faint">
             <Link href="/" className="hover:text-ink-muted">Home</Link>

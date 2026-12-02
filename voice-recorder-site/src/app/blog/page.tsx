@@ -43,7 +43,7 @@ export default function BlogIndex() {
   return (
     <>
       <Nav />
-      <main className="flex-1 pt-36 pb-24">
+      <main id="main" className="flex-1 pt-36 pb-24">
         <Container className="flex flex-col gap-16">
           <header className="flex max-w-3xl flex-col gap-5">
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-signal">The Recolx Blog</p>

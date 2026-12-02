@@ -17,12 +17,6 @@ import { FinalCTA } from "@/components/sections/FinalCTA";
 export default function Home() {
   return (
     <>
-      <a
-        href="#main"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-signal focus:px-5 focus:py-3 focus:text-sm focus:font-medium focus:text-signal-ink"
-      >
-        Skip to content
-      </a>
       <Nav />
       <main id="main" className="flex-1">
         <Hero />

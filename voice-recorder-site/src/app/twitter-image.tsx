@@ -9,7 +9,7 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
 function productImageDataUri() {
-  const file = readFileSync(join(process.cwd(), "public", "recolx-tap-device.png"));
+  const file = readFileSync(join(process.cwd(), "src", "assets", "recolx-tap-device.png"));
   return `data:image/png;base64,${file.toString("base64")}`;
 }
 

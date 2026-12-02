@@ -88,6 +88,10 @@ export function HeroVisual() {
           <img
             src={`${site.basePath}/recolx-tap-device.webp`}
             alt="Recolx Tap AI voice recorder — actual product photo"
+            width={800}
+            height={932}
+            fetchPriority="high"
+            decoding="async"
             className="h-full w-full object-contain p-5"
           />
         </div>
@@ -97,7 +101,7 @@ export function HeroVisual() {
         {STATS.map((stat) => (
           <div key={stat.value} className="glass rounded-2xl px-3 py-3 text-center">
             <p className="text-base font-semibold text-ink">{stat.value}</p>
-            <p className="text-[10px] leading-tight text-ink-muted">{stat.label}</p>
+            <p className="text-[11px] leading-tight text-ink-muted">{stat.label}</p>
           </div>
         ))}
       </div>

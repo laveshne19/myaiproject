@@ -116,9 +116,9 @@ export function Footer() {
         <div className="mt-16 flex flex-col gap-4 border-t border-border pt-8 text-xs text-ink-faint sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {site.fullName}. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="#" className="hover:text-ink-muted">Privacy</Link>
-            <Link href="#" className="hover:text-ink-muted">Terms</Link>
-            <Link href="#" className="hover:text-ink-muted">Sitemap</Link>
+            <Link href="/privacy/" className="hover:text-ink-muted">Privacy</Link>
+            <Link href="/terms/" className="hover:text-ink-muted">Terms</Link>
+            <a href={`${site.basePath}/sitemap.xml`} className="hover:text-ink-muted">Sitemap</a>
           </div>
         </div>
       </Container>
