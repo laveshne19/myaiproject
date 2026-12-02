@@ -1,6 +1,8 @@
 const Anthropic = require("@anthropic-ai/sdk");
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 
+const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || "https://shivaaionline.in";
+
 const useGemini = !!process.env.GEMINI_API_KEY;
 const anthropicClient = process.env.ANTHROPIC_API_KEY
   ? new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY })
@@ -140,7 +142,7 @@ exports.handler = async (event) => {
     return {
       statusCode: 200,
       headers: {
-        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
         "Access-Control-Allow-Headers": "Content-Type",
         "Access-Control-Allow-Methods": "POST, OPTIONS"
       },
@@ -159,7 +161,7 @@ exports.handler = async (event) => {
     if (!message || message.trim().length === 0) {
       return {
         statusCode: 400,
-        headers: { "Access-Control-Allow-Origin": "*" },
+        headers: { "Access-Control-Allow-Origin": ALLOWED_ORIGIN },
         body: JSON.stringify({ error: "Please share what is in your heart." })
       };
     }
@@ -167,7 +169,7 @@ exports.handler = async (event) => {
     if (message.trim().length > 2000) {
       return {
         statusCode: 400,
-        headers: { "Access-Control-Allow-Origin": "*" },
+        headers: { "Access-Control-Allow-Origin": ALLOWED_ORIGIN },
         body: JSON.stringify({ error: "Your message is too long. Please keep it under 2000 characters." })
       };
     }
@@ -216,7 +218,7 @@ exports.handler = async (event) => {
       statusCode: 200,
       headers: {
         "Content-Type": "application/json",
-        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
         "Cache-Control": "no-store"
       },
       body: JSON.stringify({ reply: replyText })
@@ -231,7 +233,7 @@ exports.handler = async (event) => {
         statusCode: 200,
         headers: {
           "Content-Type": "application/json",
-          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
           "Cache-Control": "no-store"
         },
         body: JSON.stringify({ reply: getDivineResponse(message, language, mode) })
@@ -239,7 +241,7 @@ exports.handler = async (event) => {
     } catch {
       return {
         statusCode: 200,
-        headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" },
+        headers: { "Content-Type": "application/json", "Access-Control-Allow-Origin": ALLOWED_ORIGIN },
         body: JSON.stringify({ reply: getDivineResponse("", "en", "chat") })
       };
     }
