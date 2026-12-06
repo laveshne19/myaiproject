@@ -39,7 +39,7 @@ function Table({ table }: { table: BlogTable }) {
     <div className="my-6 overflow-x-auto rounded-2xl border border-border">
       <table className="w-full min-w-[480px] border-collapse text-sm">
         <thead>
-          <tr className="bg-white/[0.04]">
+          <tr className="bg-card-hover">
             {table.headers.map((h) => (
               <th key={h} className="px-4 py-3 text-left font-semibold text-ink">
                 {h}
@@ -149,7 +149,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <section className="flex flex-col gap-4 pt-4">
               <h2 className="text-xl font-semibold tracking-tight text-ink sm:text-2xl">Frequently asked questions</h2>
               {post.faqs.map((f) => (
-                <div key={f.q} className="rounded-2xl border border-border bg-white/[0.02] p-5">
+                <div key={f.q} className="rounded-2xl border border-border bg-card p-5">
                   <h3 className="mb-2 text-base font-semibold text-ink">{f.q}</h3>
                   <p className="text-sm leading-relaxed">{f.a}</p>
                 </div>
@@ -181,7 +181,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 <Link
                   key={r.slug}
                   href={`/blog/${r.slug}/`}
-                  className="group rounded-2xl border border-border bg-white/[0.02] p-5 transition-colors hover:border-border-strong hover:bg-white/[0.05]"
+                  className="group rounded-2xl border border-border bg-card p-5 transition-colors hover:border-border-strong hover:bg-card-hover"
                 >
                   <h3 className="text-sm font-semibold leading-snug text-ink group-hover:text-signal">{r.title}</h3>
                 </Link>

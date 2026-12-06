@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Space_Mono } from "next/font/google";
+import { Fraunces, Inter, Space_Mono } from "next/font/google";
 import { StructuredData } from "@/components/StructuredData";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -10,6 +10,13 @@ const inter = Inter({
   display: "swap",
 });
 
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  display: "swap",
+  axes: ["opsz"],
+});
+
 const spaceMono = Space_Mono({
   variable: "--font-space-mono",
   subsets: ["latin"],
@@ -18,7 +25,7 @@ const spaceMono = Space_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#07070a",
+  themeColor: "#faf8f5",
   width: "device-width",
   initialScale: 1,
 };
@@ -79,7 +86,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceMono.variable} h-full dark`}
+      className={`${inter.variable} ${spaceMono.variable} ${fraunces.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-bg text-ink antialiased">
         <a

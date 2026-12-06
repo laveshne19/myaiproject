@@ -91,13 +91,13 @@ export function Nav() {
             className="md:hidden"
           >
             <Container>
-              <div className="mt-3 flex flex-col gap-1 rounded-2xl border border-border-strong bg-bg-elevated/98 p-4 shadow-2xl shadow-black/60 backdrop-blur-2xl">
+              <div className="mt-3 flex flex-col gap-1 rounded-2xl border border-border-strong bg-bg-elevated/98 p-4 shadow-2xl shadow-black/10 backdrop-blur-2xl">
                 {navLinks.map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
                     onClick={() => setOpen(false)}
-                    className="rounded-xl px-3 py-3 text-base text-ink-muted transition-colors hover:bg-white/5 hover:text-ink"
+                    className="rounded-xl px-3 py-3 text-base text-ink-muted transition-colors hover:bg-card hover:text-ink"
                   >
                     {link.label}
                   </Link>

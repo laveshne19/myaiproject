@@ -94,9 +94,9 @@ export function Modes() {
             >
               <Link
                 href={mode.href}
-                className="group flex h-full flex-col gap-6 rounded-3xl border border-border bg-white/[0.03] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-white/[0.06]"
+                className="group flex h-full flex-col gap-6 rounded-3xl border border-border bg-card p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-card-hover"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-white/5 text-signal transition-transform duration-500 group-hover:scale-110">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-card text-signal transition-transform duration-500 group-hover:scale-110">
                   <mode.icon size={20} strokeWidth={1.75} />
                 </div>
                 <div className="flex flex-col gap-2">

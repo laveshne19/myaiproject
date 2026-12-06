@@ -14,7 +14,7 @@ export function HeroBackground() {
         className="absolute inset-0 opacity-[0.4]"
         style={{
           backgroundImage:
-            "linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px)",
+            "linear-gradient(rgba(28,25,21,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(28,25,21,0.05) 1px, transparent 1px)",
           backgroundSize: "56px 56px",
           maskImage: "radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent)",
           WebkitMaskImage: "radial-gradient(ellipse 70% 60% at 50% 30%, black, transparent)",

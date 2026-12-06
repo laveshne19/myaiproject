@@ -21,7 +21,7 @@ export function StickyBuyBar() {
       }`}
       aria-hidden={!visible}
     >
-      <div className="glass-strong flex items-center justify-between gap-4 rounded-2xl px-4 py-3 shadow-2xl shadow-black/40">
+      <div className="glass-strong flex items-center justify-between gap-4 rounded-2xl px-4 py-3 shadow-2xl shadow-black/10">
         <div className="flex flex-col leading-tight">
           <span className="text-sm font-semibold text-ink">{site.name}</span>
           <span className="text-xs text-ink-muted">

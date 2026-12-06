@@ -36,12 +36,12 @@ function Mark({ value }: { value: Cell }) {
     );
   if (value === "partial")
     return (
-      <span className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-white/5 text-ink-faint">
+      <span className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-card text-ink-faint">
         <Minus size={13} strokeWidth={2.5} />
       </span>
     );
   return (
-    <span className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-white/5 text-ink-faint/60">
+    <span className="mx-auto flex h-6 w-6 items-center justify-center rounded-full bg-card text-ink-faint/60">
       <X size={13} strokeWidth={2.5} />
     </span>
   );

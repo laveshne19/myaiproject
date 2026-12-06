@@ -18,7 +18,7 @@ export function FAQ() {
         <SectionHeading eyebrow="Questions" title="Everything before you press record." />
 
         <Reveal variants={fadeUp} className="mx-auto w-full max-w-3xl">
-          <div className="flex flex-col divide-y divide-border rounded-3xl border border-border bg-white/[0.02]">
+          <div className="flex flex-col divide-y divide-border rounded-3xl border border-border bg-card">
             {faqs.map((item, i) => {
               const expanded = open === i;
               return (

@@ -89,7 +89,7 @@ export function Features() {
               className={feature.span}
             >
               <article
-                className={`group relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-border bg-white/[0.03] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-white/[0.06] ${
+                className={`group relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-border bg-card p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-card-hover ${
                   feature.big ? "min-h-[18rem]" : "min-h-[13rem]"
                 }`}
               >
@@ -97,7 +97,7 @@ export function Features() {
                   className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-signal/0 blur-3xl transition-all duration-500 group-hover:bg-signal/15"
                   aria-hidden
                 />
-                <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-white/5 text-signal">
+                <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-card text-signal">
                   <feature.icon size={20} strokeWidth={1.75} />
                 </div>
                 <div className="flex flex-col gap-2">

@@ -82,7 +82,7 @@ export function HeroVisual() {
 
         <div
           ref={deviceRef}
-          className="glass-strong noise absolute inset-[7%] flex items-center justify-center overflow-hidden rounded-[2.75rem] shadow-[0_40px_120px_-30px_rgba(0,0,0,0.75)] [transform-style:preserve-3d]"
+          className="glass-strong noise absolute inset-[7%] flex items-center justify-center overflow-hidden rounded-[2.75rem] shadow-[0_40px_120px_-30px_rgba(28,25,21,0.16)] [transform-style:preserve-3d]"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img

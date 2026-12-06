@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 type Status = "idle" | "loading" | "done" | "error";
 
 const inputClass =
-  "h-12 w-full rounded-2xl border border-border bg-white/5 px-4 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none";
+  "h-12 w-full rounded-2xl border border-border bg-card px-4 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none";
 
 export function OrderInquiry() {
   const [status, setStatus] = useState<Status>("idle");
@@ -28,9 +28,9 @@ export function OrderInquiry() {
 
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_1.2fr]">
           <Reveal variants={fadeUp}>
-            <div className="flex h-full flex-col gap-6 rounded-3xl border border-border bg-white/[0.03] p-8">
+            <div className="flex h-full flex-col gap-6 rounded-3xl border border-border bg-card p-8">
               <div className="flex flex-col gap-4">
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-white/5 text-signal">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-border bg-card text-signal">
                   <ShoppingBag size={20} strokeWidth={1.75} />
                 </span>
                 <h3 className="text-lg font-semibold text-ink">Ready to buy now?</h3>
@@ -78,7 +78,7 @@ export function OrderInquiry() {
                 method="POST"
                 data-netlify="true"
                 data-netlify-honeypot="bot-field"
-                className="flex flex-col gap-4 rounded-3xl border border-border bg-white/[0.03] p-8"
+                className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-8"
                 onSubmit={async (e) => {
                   e.preventDefault();
                   if (status === "loading") return;
@@ -148,7 +148,7 @@ export function OrderInquiry() {
                     rows={4}
                     required
                     placeholder="Tell us what you need — bulk pricing, GST details, questions about the app…"
-                    className="w-full rounded-2xl border border-border bg-white/5 px-4 py-3 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none"
+                    className="w-full rounded-2xl border border-border bg-card px-4 py-3 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none"
                   />
                 </div>
 

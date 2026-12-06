@@ -77,7 +77,7 @@ export function NewsletterForm({
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         placeholder="you@work.com"
-        className="h-12 w-full rounded-full border border-border bg-white/5 px-5 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none"
+        className="h-12 w-full rounded-full border border-border bg-card px-5 text-sm text-ink placeholder:text-ink-faint focus:border-signal focus:outline-none"
       />
       <button
         type="submit"

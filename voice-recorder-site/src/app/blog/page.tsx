@@ -25,7 +25,7 @@ function PostCard({ slug, title, description, date }: { slug: string; title: str
   return (
     <Link
       href={`/blog/${slug}/`}
-      className="group flex h-full flex-col gap-3 rounded-3xl border border-border bg-white/[0.03] p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-border-strong hover:bg-white/[0.06]"
+      className="group flex h-full flex-col gap-3 rounded-3xl border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-border-strong hover:bg-card-hover"
     >
       <time dateTime={date} className="font-mono text-[10px] uppercase tracking-[0.2em] text-ink-faint">
         {new Date(date + "T00:00:00Z").toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}

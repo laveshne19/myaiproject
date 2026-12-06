@@ -99,8 +99,8 @@ export function AIDemo() {
                 onClick={() => select(i)}
                 className={`group flex items-center gap-4 rounded-2xl border px-4 py-3.5 text-left transition-all duration-300 ${
                   active === i
-                    ? "border-border-strong bg-white/[0.06]"
-                    : "border-transparent hover:bg-white/[0.03]"
+                    ? "border-border-strong bg-card-hover"
+                    : "border-transparent hover:bg-card"
                 }`}
               >
                 <span
@@ -122,7 +122,7 @@ export function AIDemo() {
                   </span>
                   <span className="mt-0.5 block text-xs text-ink-faint">{s.caption}</span>
                 </span>
-                <span className="relative h-1 w-14 shrink-0 overflow-hidden rounded-full bg-white/10">
+                <span className="relative h-1 w-14 shrink-0 overflow-hidden rounded-full bg-border-strong">
                   {active === i && !paused && (
                     <motion.span
                       key={active}
@@ -261,7 +261,7 @@ export function AIDemo() {
                       initial={{ opacity: 0, x: -12 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ delay: i * 0.2, duration: 0.5 }}
-                      className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-white/[0.03] px-4 py-3.5"
+                      className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-card px-4 py-3.5"
                     >
                       <span className="flex items-center gap-3 text-sm text-ink">
                         {a.done ? (

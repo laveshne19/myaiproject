@@ -51,7 +51,7 @@ export function Testimonials() {
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {reasons.map((r, i) => (
             <Reveal key={r.title} variants={fadeUp} delay={(i % 3) * 0.08}>
-              <figure className="flex h-full flex-col gap-4 rounded-3xl border border-border bg-white/[0.03] p-7">
+              <figure className="flex h-full flex-col gap-4 rounded-3xl border border-border bg-card p-7">
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-signal/15 text-signal">
                   <Check size={16} strokeWidth={2.5} />
                 </span>

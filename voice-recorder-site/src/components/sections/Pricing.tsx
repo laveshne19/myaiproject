@@ -71,7 +71,7 @@ export function Pricing() {
         />
 
         <Reveal variants={fadeUp}>
-          <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 rounded-3xl border border-border bg-white/[0.03] p-8 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 rounded-3xl border border-border bg-card p-8 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-col gap-1">
               <div className="flex items-center gap-2">
                 <h3 className="text-lg font-semibold text-ink">Recolx Tap device</h3>
@@ -99,7 +99,7 @@ export function Pricing() {
                 className={`relative flex h-full flex-col gap-8 rounded-3xl border p-8 ${
                   plan.highlight
                     ? "border-signal/50 bg-gradient-to-b from-signal/[0.08] to-transparent shadow-[0_0_0_1px_rgba(232,166,85,0.25),0_30px_80px_-30px_rgba(232,166,85,0.35)] lg:-translate-y-4"
-                    : "border-border bg-white/[0.03]"
+                    : "border-border bg-card"
                 }`}
               >
                 {plan.highlight && (

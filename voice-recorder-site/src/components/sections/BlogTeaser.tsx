@@ -21,7 +21,7 @@ export function BlogTeaser() {
             <Reveal key={p.slug} variants={fadeUp} delay={(i % 3) * 0.06}>
               <Link
                 href={`/blog/${p.slug}/`}
-                className="group flex h-full flex-col gap-3 rounded-3xl border border-border bg-white/[0.03] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-white/[0.06]"
+                className="group flex h-full flex-col gap-3 rounded-3xl border border-border bg-card p-7 transition-all duration-500 hover:-translate-y-1 hover:border-border-strong hover:bg-card-hover"
               >
                 <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-signal">
                   {categories[p.category]}
@@ -42,7 +42,7 @@ export function BlogTeaser() {
           <div className="flex justify-center">
             <Link
               href="/blog/"
-              className="flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-border-strong hover:bg-white/5"
+              className="flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-medium text-ink transition-colors hover:border-border-strong hover:bg-card"
             >
               Browse all {posts.length} articles <ArrowRight size={15} />
             </Link>
